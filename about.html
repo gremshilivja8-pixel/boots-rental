@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="icon" type="img/x-icon" href="">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+        integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.8.2/css/lightbox.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<title>Boots Rent</title>
+
+</head>
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top p-0 flex-column">
+        <div class="container-fluid d-flex justify-content-between align-items-center px-4 py-0">
+
+       
+            <div class="d-flex align-items-center">
+                <img src="image/logo.jpg" alt="Nevica" height="50">
+                <div class="ms-3 text-white small text-nowrap d-none d-lg-block">
+                    <span style="opacity: 0.7;">Call Us Today!</span><br>
+                    <strong>755 302 8549</strong>
+                </div>
+            </div>
+
+     
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav text-nowrap">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="index.html" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            HOME
+                        </a>
+                        <ul class="dropdown-menu shadow-sm" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="index.html">Elementor</a></li>
+                            <li><a class="dropdown-item" href="#">Wpbakery</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li class="nav-item"><a class="nav-link active" href="about.html">ABOUT</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="fleet.html" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Our Fleet
+                        </a>
+                        <ul class="dropdown-menu shadow-sm" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="fleet.html">All Listing</a></li>
+                            <li><a class="dropdown-item" href="#">Rent Boats</a></li>
+                            <li><a class="dropdown-item" href="#">Fast Book(New)</a></li>
+                            <li><a class="dropdown-item" href="#">Booking WooCommerce</a></li>
+                            <li><a class="dropdown-item" href="#">Costum Link</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="pages.html">PAGES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">NEWS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">CONTACTS</a></li>
+                </ul>
+            </div>
+
+          
+            <div class="d-flex align-items-center d-none d-lg-flex">
+                <div class="me-3">
+                    <a href="#" class="text-white mx-2"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" class="text-white mx-2"><i class="fab fa-instagram"></i></a>
+                </div>
+                <a href="#" class="btn btn-primary py-4 px-4 rounded-0 fw-bold border-0">BOOK A YACHT</a>
+            </div>
+
+        </div>
+    </nav>
+
+ 
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasMenu" style="width: 300px;">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold">MENU</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav flex-column">
+                <li class="nav-item border-bottom"><a class="nav-link text-dark py-3" href="#">HOME</a></li>
+                <li class="nav-item border-bottom"><a class="nav-link text-dark py-3" href="#">ABOUT</a></li>
+                <li class="nav-item border-bottom"><a class="nav-link text-dark py-3" href="#">OUR FLEET</a></li>
+                <li class="nav-item border-bottom"><a class="nav-link text-dark py-3" href="#">PAGES</a></li>
+                <li class="nav-item border-bottom"><a class="nav-link text-dark py-3" href="#">NEWS</a></li>
+                <li class="nav-item"><a class="nav-link text-dark py-3" href="#">CONTACTS</a></li>
+            </ul>
+            <div class="mt-5">
+                <button class="btn btn-outline-secondary btn-sm">🇦l Shqip</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- aboutus section -->
+    <section class="aboutus-section" style="margin-top: 100px;">
+
+        <div class=" container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-md-8 text-white z-index-1">
+
+                    <h1 class="dispaly-4 fw-blod" style="margin-left: 550px; margin-top: 100px; font-size: 90px;">About
+                    </h1>
+                    <p class="subtitle" style="margin-left: 580px;"> Home >> About</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="col-mb-2">
+        <div class="blue-footer-bar"></div>
+    </div>
+
+
+    <!-- about section -->
+    <section class="about-section py-5" style="margin-top: 50px;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-12 text-content">
+                    <h2 class="section-title mb-4" style="font-size: 50px;">Providing a large <br> fleet of Boats for a
+                        <br>perfect and dreamy <br> experience</h2>
+                    <p class="description mb-4">
+                        The business owner’s objective was to have an online presence that would <br> provide potential
+                        clients with rich information and encourage them to <br> spend time reading through descriptions
+                        of the sailboats and the company <br> itself in detail.
+                        Nevica WordPress theme is perfect if you want to create a <br>professional looking website for
+                        your sailing rental business.
+                    </p>
+
+                    <ul class="features-list mb-5">
+                        <li>Stunning Cruise Paths You Follow</li>
+                        <li>Premium Boats & Yachts</li>
+                        <li>Our Professional Approach</li>
+                        <li>Quality Service Guaranteed</li>
+                    </ul>
+
+                    <div class="signature-block">
+                        <img src="image/sign.jpg" alt="fimra e persont">
+                        <p class="signature-title">CEO, Nevica Boat Rentals</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-12 text-center">
+                    <div class="curved-image-wrapper">
+                        <img src="image/personaaa.jpg" alt="Varka dhe personi" class="img-fluid curved-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="picture-gallery py-5">
+        <div class="container text-center mb-5">
+            <h2 class="fw-bold">Picture Gallery</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Every yacht enthusiast expects more from yacht rental company. Rental site has to be pleasant to the eye
+                and fully enabled for many testimonial features.
+            </p>
+            <div class="divider"></div>
+        </div>
+
+
+        <div class="col-lg-6" style="margin-left: 500px;">
+            <div id="boatSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/JOSEPH.JPG" class="card-img-top rounded" alt="">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Joseph Edward</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/MAREY.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Marey Jan Patrick</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/LIAM.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Liam Phillips</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/ROBBIE.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Robbie Russell</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/ROBBIE.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Robbie Russell</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/JOSEPH.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Joseph Edward</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/MAREY.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Marey Jan Patrick</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey; "><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                             <div class="col-md-3">
+                                <div class="box border-0 text-center">
+                                    <img src="image/LIAM.JPG" class="card-img-top rounded" alt="...">
+                                    <div class="card-body px-0 text-start">
+                                        <h5 class="fw-bold" style="text-align: center;">Liam Phillips</h5>
+                                        <p class="small text-muted" style="text-align: center;">Company Manager</p>
+                                        <div class="social-icons">
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-behance"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-google"></i></a>
+                                            <a href="#" class="icon-link" style="color: dimgrey;"><i
+                                                    class="fab fa-youtube"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <button class="carousel-control-prev custom-control" type="button" data-bs-target="#boatSlider"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next custom-control" type="button" data-bs-target="#boatSlider"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+    <section class="py-5 bg-light border-top border-bottom">
+        <div class="container">
+            <div class="row align-items-center justify-content-around text-center">
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo1.jpg" alt="Summer Ship" class="img-fluid client-logo">
+                </div>
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo2.jpg" alt="Sailing Boat" class="img-fluid client-logo">
+                </div>
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo3.jpg" alt="Sea Travel" class="img-fluid client-logo">
+                </div>
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo4.jpg" alt="Sea Voyage" class="img-fluid client-logo">
+                </div>
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo5.jpg" alt="Sailing" class="img-fluid client-logo">
+                </div>
+
+                <div class="col-6 col-md-2 mb-4 mb-md-0 d-flex justify-content-center">
+                    <img src="image/logo6.jpg" alt="Luxury Yacht" class="img-fluid client-logo">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <footer class="footer-section text-white py-5" style="background-color: #0b1120;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-logo mb-3">
+                        <img src="image/logo.jpg" alt="">
+                    </div>
+                    <p class="small text-secondary">
+                        Ceipisicing elit sed do eiusmod tempor laboe dolore magna aliqa Ut enim ad minim veniam quis
+                        nostrud exercitation ullam co laboris nis aliquip comsecd.
+                    </p>
+                    <div class="subscribe-form mt-4">
+                        <h6>Subscribe Newsletter</h6>
+                        <div class="input-group mb-3 custom-input">
+                            <input type="text" class="form-control bg-transparent text-white border-secondary"
+                                placeholder="YOUR EMAIL">
+                            <span class="input-group-text bg-transparent border-secondary text-white"><i
+                                    class="fa fa-paper-plane"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4 offset-lg-1">
+                    <h5 class="mb-4">Boat Services</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Wedding Facility</a></li>
+
+                        <li><a href="#">Cruise and Marina</a></li>
+
+                        <li><a href="#">Yacht Party Event</a></li>
+
+                        <li><a href="#">Corporate Event</a></li>
+
+                        <li><a href="#">Fishing Cruiser</a></li>
+
+                        <li><a href="#">Overnight Stay</a></li>
+
+                        <li><a href="#">Birthday Party Yacht</a></li>
+
+                        <li><a href="#">Boats Rentals</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">About Nevica</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Home</a></li>
+
+                        <li><a href="#">About us</a></li>
+
+                        <li><a href="#">Our Shop</a></li>
+
+                        <li><a href="#">Our News</a></li>
+
+                        <li><a href="#">Boat Fleet</a></li>
+
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-4">Get In Touch</h5>
+                    <ul class="list-unstyled contact-info mb-4">
+                        <li><i class="fa fa-map-marker me-2"></i> Fairview Ave, El Monte, CA 91732</li>
+                        <li><i class="fa fa-envelope me-2"></i> support@example.com</li>
+                        <li><i class="fa fa-phone me-2"></i> Phone: + (123) 456 74700</li>
+                    </ul>
+                    <div class="social-links mb-4">
+                        <a href="#" class="me-3 text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3 text-white"><i class="fab fa-instagram"></i></a>
+                    </div>
+                    <button class="btn btn-info text-white fw-bold px-4 py-2 w-100 rounded-0">BOOKING OUR BOATS</button>
+                </div>
+            </div>
+
+            <hr class="border-secondary mt-5">
+            <div class="text-center mt-4">
+                <p class="small text-secondary" style="font-size: 20px;">(c) 2026 nevica Boat Rentals - All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.5/js/lightbox.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
+        crossorigin="anonymous"></script>
+
+
+    <script src="script.js"></script>
+    <script>
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+    </script>
+
+
+</body>
+
+</html>
